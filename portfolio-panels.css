@@ -1,0 +1,810 @@
+/* ============================================
+   Portfolio Content Layer - Storytelling Panels
+   Positioned center-screen, above background
+   ============================================ */
+
+.portfolio-content {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 12;
+  width: 85%;
+  max-width: 900px;
+  min-height: 280px;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* --- Base Panel --- */
+.portfolio-panel {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  opacity: 0;
+  pointer-events: none;
+  text-align: center;
+  color: #ffffff;
+  font-family: 'Helvetica Neue', 'Arial', sans-serif;
+  will-change: transform, opacity, filter;
+}
+
+/* --- Glassmorphism Card --- */
+.panel-glass {
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  box-shadow: 
+    0 4px 24px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* --- Panel 1: Project Title --- */
+.panel-eyebrow {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  opacity: 0.4;
+  margin-bottom: 0.75rem;
+}
+
+.panel-title {
+  font-size: clamp(1.8rem, 4.5vw, 3.2rem);
+  font-weight: 200;
+  letter-spacing: 0.06em;
+  margin: 0 0 1.25rem 0;
+  text-shadow: 0 0 60px rgba(255,255,255,0.12);
+  line-height: 1.2;
+}
+
+.panel-description {
+  font-size: clamp(0.95rem, 2vw, 1.25rem);
+  font-weight: 200;
+  letter-spacing: 0.04em;
+  line-height: 1.6;
+  opacity: 0.65;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* --- Panel 2: Image Grid --- */
+.panel-images {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+
+.panel-images img {
+  width: 180px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 6px;
+  opacity: 0.55;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.4);
+  transition: opacity 0.4s ease;
+  filter: saturate(0.85);
+}
+
+/* --- Panel 3: Tech Tags --- */
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  justify-content: center;
+  margin-top: 1.25rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tech-tag {
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 300;
+  letter-spacing: 0.03em;
+  color: rgba(255,255,255,0.8);
+  backdrop-filter: blur(4px);
+}
+
+/* --- Panel 4: Process Steps --- */
+.panel-mission-text {
+  font-size: clamp(0.85rem, 1.8vw, 1.05rem);
+  font-weight: 200;
+  letter-spacing: 0.03em;
+  line-height: 1.8;
+  opacity: 0.6;
+  max-width: 600px;
+  margin: 0 auto 1.5rem auto;
+}
+
+.process-steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.process-step {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 0.5rem 1.1rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  color: rgba(255,255,255,0.6);
+}
+
+.process-step::before {
+  content: '◆';
+  margin-right: 0.4rem;
+  font-size: 0.45rem;
+  opacity: 0.4;
+  vertical-align: middle;
+}
+
+/* --- Panel 5: Impact Metrics --- */
+.metrics-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.metric-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.07);
+  padding: 1.1rem 1.4rem;
+  border-radius: 8px;
+  min-width: 130px;
+  text-align: center;
+  backdrop-filter: blur(4px);
+}
+
+.metric-value {
+  font-size: clamp(1.6rem, 3.5vw, 2.5rem);
+  font-weight: 200;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.15rem;
+  color: #ffffff;
+}
+
+.metric-label {
+  font-size: 0.65rem;
+  font-weight: 300;
+  letter-spacing: 0.08em;
+  opacity: 0.45;
+  text-transform: uppercase;
+}
+
+.metric-footer {
+  font-size: 0.8rem;
+  font-weight: 200;
+  letter-spacing: 0.04em;
+  opacity: 0.5;
+  margin-top: 1.5rem;
+}
+
+/* ============================================
+   Panel 6: Problem
+   ============================================ */
+.problem-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem auto 0;
+  max-width: 520px;
+  text-align: left;
+}
+
+.problem-list li {
+  font-size: clamp(0.85rem, 1.6vw, 1rem);
+  font-weight: 200;
+  letter-spacing: 0.03em;
+  line-height: 1.7;
+  opacity: 0.7;
+  padding: 0.4rem 0 0.4rem 1.2rem;
+  position: relative;
+}
+
+.problem-list li::before {
+  content: '◈';
+  position: absolute;
+  left: 0;
+  opacity: 0.35;
+  font-size: 0.6rem;
+  top: 0.55rem;
+}
+
+/* ============================================
+   Panel 7: Objectives
+   ============================================ */
+.objective-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-top: 1.25rem;
+}
+
+.objective-item {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.07);
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 300;
+  letter-spacing: 0.03em;
+  color: rgba(255,255,255,0.75);
+}
+
+.objective-item::before {
+  content: '→';
+  margin-right: 0.5rem;
+  opacity: 0.4;
+}
+
+/* ============================================
+   Panel 8: Solution
+   ============================================ */
+.solution-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-top: 1.25rem;
+}
+
+.solution-pillar {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.07);
+  padding: 0.8rem 1.2rem;
+  border-radius: 8px;
+  min-width: 110px;
+  text-align: center;
+}
+
+.solution-pillar .pillar-icon {
+  font-size: 1.2rem;
+  margin-bottom: 0.3rem;
+  opacity: 0.5;
+}
+
+.solution-pillar .pillar-label {
+  font-size: 0.7rem;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  opacity: 0.6;
+}
+
+/* ============================================
+   Panel 9: Features
+   ============================================ */
+.feature-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+  margin-top: 1rem;
+  text-align: left;
+}
+
+.feature-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.06);
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+}
+
+.feature-card .feature-name {
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.2rem;
+  color: rgba(255,255,255,0.85);
+}
+
+.feature-card .feature-desc {
+  font-size: 0.65rem;
+  font-weight: 200;
+  letter-spacing: 0.03em;
+  opacity: 0.5;
+  line-height: 1.4;
+}
+
+/* ============================================
+   Panel 10: Design
+   ============================================ */
+.design-steps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+}
+
+.design-step {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.07);
+  padding: 0.7rem 1.1rem;
+  border-radius: 8px;
+  text-align: center;
+  min-width: 90px;
+}
+
+.design-step .step-num {
+  font-size: 0.6rem;
+  font-weight: 400;
+  opacity: 0.3;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.2rem;
+}
+
+.design-step .step-label {
+  font-size: 0.7rem;
+  font-weight: 300;
+  opacity: 0.65;
+  letter-spacing: 0.04em;
+}
+
+/* ============================================
+   Panel 11: Architecture
+   ============================================ */
+.arch-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 1rem;
+}
+
+.arch-layer {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 0.45rem 1.8rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  opacity: 0.7;
+  min-width: 120px;
+  text-align: center;
+}
+
+.arch-connector {
+  font-size: 0.5rem;
+  opacity: 0.2;
+  line-height: 1;
+}
+
+/* ============================================
+   Panel 12: Security
+   ============================================ */
+.security-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.security-badge {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.07);
+  padding: 0.45rem 1rem;
+  border-radius: 6px;
+  font-size: 0.7rem;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  opacity: 0.7;
+}
+
+.security-badge::before {
+  content: '🛡';
+  margin-right: 0.4rem;
+  font-size: 0.6rem;
+  opacity: 0.5;
+}
+
+/* ============================================
+   Panel 13: Performance
+   ============================================ */
+.perf-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.8rem;
+  margin-top: 1.25rem;
+}
+
+.perf-stat {
+  text-align: center;
+  min-width: 100px;
+}
+
+.perf-stat .perf-value {
+  font-size: clamp(1.3rem, 3vw, 2rem);
+  font-weight: 200;
+  letter-spacing: 0.02em;
+  color: #fff;
+  margin-bottom: 0.1rem;
+}
+
+.perf-stat .perf-label {
+  font-size: 0.6rem;
+  font-weight: 300;
+  letter-spacing: 0.08em;
+  opacity: 0.4;
+  text-transform: uppercase;
+}
+
+/* ============================================
+   Panel 14: Integrations
+   ============================================ */
+.integration-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.integration-chip {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 0.35rem 0.9rem;
+  border-radius: 16px;
+  font-size: 0.7rem;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  color: rgba(255,255,255,0.7);
+}
+
+/* ============================================
+   Panel 15: Results (Large)
+   ============================================ */
+.result-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.result-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.07);
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  min-width: 150px;
+  text-align: center;
+  backdrop-filter: blur(4px);
+}
+
+.result-card .result-value {
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+  font-weight: 200;
+  letter-spacing: 0.02em;
+  color: #fff;
+  margin-bottom: 0.15rem;
+}
+
+.result-card .result-label {
+  font-size: 0.65rem;
+  font-weight: 300;
+  letter-spacing: 0.08em;
+  opacity: 0.45;
+  text-transform: uppercase;
+}
+
+/* ============================================
+   Panel 16: Testimonial
+   ============================================ */
+.testimonial-card {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.testimonial-card .testimonial-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 0.75rem;
+  opacity: 0.7;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.testimonial-card .testimonial-quote {
+  font-size: clamp(0.85rem, 1.8vw, 1.05rem);
+  font-weight: 200;
+  letter-spacing: 0.03em;
+  line-height: 1.7;
+  opacity: 0.7;
+  max-width: 500px;
+  margin: 0 auto 1rem;
+  font-style: italic;
+}
+
+.testimonial-card .testimonial-author {
+  font-size: 0.8rem;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  opacity: 0.5;
+}
+
+.testimonial-card .testimonial-role {
+  font-size: 0.6rem;
+  font-weight: 300;
+  letter-spacing: 0.08em;
+  opacity: 0.35;
+  text-transform: uppercase;
+}
+
+/* ============================================
+   Panel 17: Gallery
+   ============================================ */
+.gallery-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.gallery-grid img {
+  width: 130px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 6px;
+  opacity: 0.55;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+  filter: saturate(0.8);
+}
+
+/* ============================================
+   Panel 18: Process Timeline
+   ============================================ */
+.timeline-flow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 1rem;
+}
+
+.timeline-node {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.07);
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  font-size: 0.65rem;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  opacity: 0.65;
+}
+
+.timeline-arrow {
+  font-size: 0.5rem;
+  opacity: 0.2;
+}
+
+/* ============================================
+   Panel 19: Differentiators
+   ============================================ */
+.diff-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  text-align: left;
+}
+
+.diff-card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.06);
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.diff-card .diff-label {
+  font-size: 0.75rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: rgba(255,255,255,0.8);
+}
+
+.diff-card .diff-desc {
+  font-size: 0.6rem;
+  font-weight: 200;
+  letter-spacing: 0.03em;
+  opacity: 0.45;
+  margin-top: 0.15rem;
+}
+
+/* ============================================
+   Panel 20: FAQ
+   ============================================ */
+.faq-list {
+  margin-top: 1rem;
+  text-align: left;
+  max-width: 550px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.faq-item {
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  padding: 0.6rem 0;
+}
+
+.faq-item:last-child {
+  border-bottom: none;
+}
+
+.faq-item .faq-q {
+  font-size: 0.8rem;
+  font-weight: 300;
+  letter-spacing: 0.03em;
+  opacity: 0.75;
+  margin-bottom: 0.15rem;
+}
+
+.faq-item .faq-a {
+  font-size: 0.7rem;
+  font-weight: 200;
+  letter-spacing: 0.03em;
+  opacity: 0.4;
+  line-height: 1.5;
+}
+
+/* ============================================
+   Panel 21: CTA
+   ============================================ */
+.cta-text {
+  font-size: clamp(1rem, 2.2vw, 1.3rem);
+  font-weight: 200;
+  letter-spacing: 0.04em;
+  opacity: 0.7;
+  margin: 0 0 1.25rem;
+}
+
+.cta-button {
+  display: inline-block;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.15);
+  padding: 0.7rem 2rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 300;
+  letter-spacing: 0.08em;
+  color: rgba(255,255,255,0.85);
+  text-decoration: none;
+  transition: background 0.3s, border-color 0.3s;
+  cursor: pointer;
+}
+
+.cta-button:hover {
+  background: rgba(255,255,255,0.12);
+  border-color: rgba(255,255,255,0.25);
+}
+
+/* ============================================
+   Panel Grid fixes for 2-column layouts on mobile
+   ============================================ */
+@media (max-width: 768px) {
+  .feature-grid,
+  .diff-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid img {
+    width: 100px;
+    height: 70px;
+  }
+
+  .result-card {
+    min-width: 100px;
+    padding: 0.7rem 1rem;
+  }
+
+  .arch-layer {
+    padding: 0.35rem 1.2rem;
+    font-size: 0.65rem;
+    min-width: 90px;
+  }
+
+  .perf-stat {
+    min-width: 70px;
+  }
+}
+
+/* --- Responsive (existing extended) --- */
+@media (max-width: 768px) {
+  .portfolio-content {
+    width: 88%;
+    min-height: 240px;
+  }
+
+  .panel-glass {
+    padding: 1.8rem 1.25rem;
+    border-radius: 12px;
+  }
+
+  .panel-images img {
+    width: 130px;
+    height: 95px;
+  }
+
+  .metrics-grid {
+    gap: 0.6rem;
+  }
+
+  .metric-card {
+    min-width: 90px;
+    padding: 0.7rem 0.8rem;
+  }
+
+  .process-step {
+    padding: 0.35rem 0.7rem;
+    font-size: 0.65rem;
+  }
+  
+  .tech-tag {
+    font-size: 0.7rem;
+    padding: 0.3rem 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .portfolio-content {
+    width: 92%;
+    min-height: 200px;
+  }
+
+  .panel-glass {
+    padding: 1.25rem 1rem;
+    border-radius: 10px;
+  }
+
+  .panel-images img {
+    width: 90px;
+    height: 70px;
+  }
+
+  .panel-title {
+    font-size: 1.4rem;
+  }
+
+  .panel-description {
+    font-size: 0.85rem;
+  }
+
+  .metric-card {
+    min-width: 75px;
+    padding: 0.5rem 0.6rem;
+  }
+
+  .metric-value {
+    font-size: 1.3rem;
+  }
+}

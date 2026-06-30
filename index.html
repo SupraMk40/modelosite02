@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>🚄 ScrollTriggering Through a Tube GSAP - ScrollTrigger Demo</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <canvas class="experience"></canvas>
+<div class="scrollTarget"></div>
+<div class="vignette-radial"></div>
+
+<!-- Storytelling Panels Layer -->
+<div class="portfolio-content">
+
+  <!-- Panel 1: Project Title -->
+  <div class="portfolio-panel portfolio-panel--1">
+    <div class="panel-glass">
+      <span class="panel-eyebrow">Featured Project</span>
+      <h2 class="panel-title">Orion Platform</h2>
+      <p class="panel-description">
+        Ecossistema SaaS desenvolvido para acelerar operações empresariais.
+      </p>
+    </div>
+  </div>
+
+  <!-- Panel 2: Images -->
+  <div class="portfolio-panel portfolio-panel--2">
+    <div class="panel-glass">
+      <h2 class="panel-title" style="margin-bottom:0.75rem;">Exploração Visual</h2>
+      <div class="panel-images">
+        <img src="https://picsum.photos/seed/dashboard/300/200" alt="Dashboard" loading="lazy">
+        <img src="https://picsum.photos/seed/enterprise/300/200" alt="Enterprise" loading="lazy">
+        <img src="https://picsum.photos/seed/analytics/300/200" alt="Analytics" loading="lazy">
+        <img src="https://picsum.photos/seed/saas/300/200" alt="SaaS Platform" loading="lazy">
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel 3: Technologies -->
+  <div class="portfolio-panel portfolio-panel--3">
+    <div class="panel-glass">
+      <span class="panel-eyebrow">Stack</span>
+      <h2 class="panel-title" style="font-size:clamp(1.4rem,3.5vw,2.2rem);margin-bottom:0.5rem;">Tecnologias Utilizadas</h2>
+      <div class="tech-tags">
+        <span class="tech-tag">React</span>
+        <span class="tech-tag">Next.js</span>
+        <span class="tech-tag">TypeScript</span>
+        <span class="tech-tag">Node.js</span>
+        <span class="tech-tag">Express</span>
+        <span class="tech-tag">PostgreSQL</span>
+        <span class="tech-tag">Docker</span>
+        <span class="tech-tag">AWS</span>
+        <span class="tech-tag">OpenAI API</span>
+        <span class="tech-tag">Figma</span>
+        <span class="tech-tag">GitHub Actions</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel 4: Process -->
+  <div class="portfolio-panel portfolio-panel--4">
+    <div class="panel-glass">
+      <span class="panel-eyebrow">Metodologia</span>
+      <h2 class="panel-title" style="font-size:clamp(1.4rem,3.5vw,2.2rem);margin-bottom:0.5rem;">Missão Concluída</h2>
+      <p class="panel-mission-text">
+        Cada projeto começa entendendo profundamente o problema.
+        Depois definimos a estratégia, projetamos a experiência,
+        construímos uma arquitetura escalável, desenvolvemos,
+        integramos, testamos, realizamos o deploy e seguimos evoluindo.
+      </p>
+      <div class="process-steps">
+        <span class="process-step">Descoberta</span>
+        <span class="process-step">Estratégia</span>
+        <span class="process-step">UX/UI</span>
+        <span class="process-step">Desenvolvimento</span>
+        <span class="process-step">Integração</span>
+        <span class="process-step">Testes</span>
+        <span class="process-step">Deploy</span>
+        <span class="process-step">Evolução Contínua</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel 5: Impact -->
+  <div class="portfolio-panel portfolio-panel--5">
+    <div class="panel-glass">
+      <span class="panel-eyebrow">Resultados</span>
+      <h2 class="panel-title" style="font-size:clamp(1.4rem,3.5vw,2.2rem);margin-bottom:0.25rem;">Impacto da Missão</h2>
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <div class="metric-value">58%</div>
+          <div class="metric-label">+ Velocidade Operacional</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">40%</div>
+          <div class="metric-label">- Tarefas Manuais</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">72%</div>
+          <div class="metric-label">+ Conversão</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">99.9%</div>
+          <div class="metric-label">Disponibilidade</div>
+        </div>
+      </div>
+      <p class="metric-footer">Arquitetura preparada para crescer.</p>
+    </div>
+  </div>
+
+  <!-- Panel 6: Problem -->
+  <div class="portfolio-panel portfolio-panel--6">
+    <div class="panel-glass">
+      <span class="panel-eyebrow">Desafio</span>
+      <h2 class="panel-title" style="font-size:clamp(1.4rem,3.5vw,2.2rem);margin-bottom:0.5rem;">O Problema</h2>
+      <p class="panel-description" style="margin-bottom:0.5rem;">
+        A Orion operava com processos fragmentados e ferramentas desconectadas,
+        gerando retrabalho, retenção de dados ineficiente e baixa produtividade.
+      </p>
+      <ul class="problem-list">
+        <li>Processos manuais lentos e sujeitos a erros</li>
+        <li>Excesso de tarefas repetitivas sem automação</li>
+        <li>Sistemas legados sem integração entre si</li>
+        <li>Crescimento desorganizado sem base escalável</li>
+        <li>Baixa visibilidade sobre métricas do negócio</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Panel 7: Goals -->
+  <div class="portfolio-panel portfolio-panel--7">
+    <div class="panel-glass">
+      <span class="panel-eyebrow">Metas</span>
+      <h2 class="panel-title" style="font-size:clamp(1.4rem,3.5vw,2.2rem);margin-bottom:0.5rem;">Objetivos do Projeto</h2>
+      <p class="panel-description" style="margin-bottom:0.25rem;font-size:clamp(0.8rem,1.6vw,0.95rem);">
+        Metas definidas em conjunto com a liderança da Orion.
+      </p>
+      <div class="objective-grid">
+        <span class="objective-item">Automatizar processos críticos</span>
+        <span class="objective-item">Reduzir custos operacionais</span>
+        <span class="objective-item">Melhorar experiência do usuário</span>
+        <span class="objective-item">Integrar setores da empresa</span>
+        <span class="objective-item">Aumentar conversões em 72%</span>
+        <span class="objective-item">Centralizar dados em tempo real</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel 8: Solution -->
+  <div class="portfolio-panel portfolio-panel--8">
+    <div class="panel-glass">
+      <span class="panel-eyebrow">Solução</span>
+      <h2 class="panel-title" style="font-size:clamp(1.4rem,3.5vw,2.2rem);margin-bottom:0.5rem;">A Plataforma</h2>
+      <p class="panel-description" style="margin-bottom:0.75rem;font-size:clamp(0.8rem,1.6vw,0.95rem);">
+        Arquitetura moderna, escalável e segura, construída do zero
+        para atender às necessidades de uma operação em crescimento.
+      </p>
+      <div class="solution-grid">
+        <div class="solution-pillar">
+          <div class="pillar-icon">⚡</div>
+          <div class="pillar-label">Alta Performance</div>
+        </div>
+        <div class="solution-pillar">
+          <div class="pillar-icon">📈</div>
+          <div class="pillar-label">Escalabilidade</div>
+        </div>
+        <div class="solution-pillar">
+          <div class="pillar-icon">🔒</div>
+          <div class="pillar-label">Segurança</div>
+        </div>
+        <div class="solution-pillar">
+          <div class="pillar-icon">🤖</div>
+          <div class="pillar-label">Automação</div>
+        </div>
+        <div class="solution-pillar">
+          <div class="pillar-icon">🔗</div>
+          <div class="pillar-label">Integrações</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel 9: Features -->
+  <div class="portfolio-panel portfolio-panel--9">
+    <div class="panel-glass">
+      <span class="panel-eyebrow">Recursos</span>
+      <h2 class="panel-title" style="font-size:clamp(1.4rem,3.5vw,2.2rem);margin-bottom:0.25rem;">Funcionalidades</h2>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-name">Dashboard Inteligente</div>
+          <div class="feature-desc">Visão unificada com métricas em tempo real</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-name">Gestão de Clientes</div>
+          <div class="feature-desc">CRM completo com histórico e automação</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-name">Relatórios & Analytics</div>
+          <div class="feature-desc">Insights acionáveis com IA generativa</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-name">Automações Inteligentes</div>
+          <div class="feature-desc">Fluxos automatizados sem código</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-name">API & Integrações</div>
+          <div class="feature-desc">REST API aberta para ecossistema externo</div>
+        </div>
+        <div class="feature-card">
+          <div class="feature-name">Controle de Acesso</div>
+          <div class="feature-desc">Permissões granulares por perfil</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel 10: Design -->
+  <div class="portfolio-panel portfolio-panel--10">
+    <div class="panel-glass">
+      <span class="panel-eyebrow">UX/UI</span>
+      <h2 class="panel-title" style="font-size:clamp(1.4rem,3.5vw,2.2rem);margin-bottom:0.5rem;">Design & Experiência</h2>
+      <p class="panel-description" style="margin-bottom:0.75rem;font-size:clamp(0.8rem,1.6vw,0.95rem);">
+        Pesquisa, prototipação e design system para uma experiência
+        consistente, acessível e centrada no usuário.
+      </p>
+      <div class="design-steps">
+        <div class="design-step">
+          <div class="step-num">01</div>
+          <div class="step-label">Pesquisa</div>
+        </div>
+        <div class="design-step">
+          <div class="step-num">02</div>
+          <div class="step-label">Wireframes</div>
+        </div>
+        <div class="design-step">
+          <div class="step-num">03</div>
+          <div class="step-label">Design System</div>
+        </div>
+        <div class="design-step">
+          <div class="step-num">04</div>
+          <div class="step-label">Componentes</div>
+        </div>
+        <div class="design-step">
+          <div class="step-num">05</div>
+          <div class="step-label">Acessibilidade</div>
+        </div>
+        <div class="design-step">
+          <div class="step-num">06</div>
+          <div class="step-label">Validação</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel 11: Architecture -->
+  <div class="portfolio-panel portfolio-panel--11">
+    <div class="panel-glass">
+      <span class="panel-eyebrow">Estrutura</span>
+      <h2 class="panel-title" style="font-size:clamp(1.4rem,3.5vw,2.2rem);margin-bottom:0.25rem;">Arquitetura</h2>
+      <div class="arch-stack">
+        <div class="arch-layer">Frontend (React + Next.js)</div>
+        <div class="arch-connector">▼</div>
+        <div class="arch-layer">API Gateway (Node.js)</div>
+        <div class="arch-connector">▼</div>
+        <div class="arch-layer">Microsserviços</div>
+        <div class="arch-connector">▼</div>
+        <div class="arch-layer">Banco de Dados (PostgreSQL)</div>
+        <div class="arch-connector">▼</div>
+        <div class="arch-layer">Cloud (AWS)</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel 12: Security -->
+  <div class="portfolio-panel portfolio-panel--12">
+    <div class="panel-glass">
+      <span class="panel-eyebrow">Segurança</span>
+      <h2 class="panel-title" style="font-size:clamp(1.4rem,3.5vw,2.2rem);margin-bottom:0.25rem;">Proteção de Dados</h2>
+      <div class="security-grid">
+        <span class="security-badge">Autenticação JWT</span>
+        <span class="security-badge">Criptografia AES-256</span>
+        <span class="security-badge">Backups Automáticos</span>
+        <span class="security-badge">Logs & Auditoria</span>
+        <span class="security-badge">Monitoramento 24/7</span>
+        <span class="security-badge">Controle de Acesso RBAC</span>
+        <span class="security-badge">Conformidade LGPD</span>
+        <span class="security-badge">Firewall WAF</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel 13: Performance -->
+  <div class="portfolio-panel portfolio-panel--13">
+    <div class="panel-glass">
+      <span class="panel-eyebrow">Performance</span>
+      <h2 class="panel-title" style="font-size:clamp(1.4rem,3.5vw,2.2rem);margin-bottom:0.25rem;">Otimização</h2>
+      <div class="perf-grid">
+        <div class="perf-stat">
+          <div class="perf-value">&lt;200ms</div>
+          <div class="perf-label">Resposta API</div>
+        </div>
+        <div class="perf-stat">
+          <div class="perf-value">98</div>
+          <div class="perf-label">Lighthouse</div>
+        </div>
+        <div class="perf-stat">
+          <div class="perf-value">A</div>
+          <div class="perf-label">Core Web Vitals</div>
+        </div>
+        <div class="perf-stat">
+          <div class="perf-value">95%</div>
+          <div class="perf-label">Cache Hit Rate</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel 14: Integrations -->
+  <div class="portfolio-panel portfolio-panel--14">
+    <div class="panel-glass">
+      <span class="panel-eyebrow">Integrações</span>
+      <h2 class="panel-title" style="font-size:clamp(1.4rem,3.5vw,2.2rem);margin-bottom:0.25rem;">Ecossistema</h2>
+      <div class="integration-grid">
+        <span class="integration-chip">Stripe</span>
+        <span class="integration-chip">OpenAI</span>
+        <span class="integration-chip">AWS</span>
+        <span class="integration-chip">Google Maps</span>
+        <span class="integration-chip">WhatsApp API</span>
+        <span class="integration-chip">Slack</span>
+        <span class="integration-chip">HubSpot</span>
+        <span class="integration-chip">Zapier</span>
+        <span class="integration-chip">GitHub</span>
+        <span class="integration-chip">Firebase</span>
+        <span class="integration-chip">Redis</span>
+        <span class="integration-chip">Datadog</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel 15: Results Large -->
+  <div class="portfolio-panel portfolio-panel--15">
+    <div class="panel-glass">
+      <span class="panel-eyebrow">Métrica Final</span>
+      <h2 class="panel-title" style="font-size:clamp(1.4rem,3.5vw,2.2rem);margin-bottom:0.25rem;">Impacto Real</h2>
+      <div class="result-grid">
+        <div class="result-card">
+          <div class="result-value">+320%</div>
+          <div class="result-label">Eficiência</div>
+        </div>
+        <div class="result-card">
+          <div class="result-value">+180%</div>
+          <div class="result-label">Produtividade</div>
+        </div>
+        <div class="result-card">
+          <div class="result-value">-65%</div>
+          <div class="result-label">Tempo Operacional</div>
+        </div>
+        <div class="result-card">
+          <div class="result-value">99,99%</div>
+          <div class="result-label">Disponibilidade</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel 16: Testimonial -->
+  <div class="portfolio-panel portfolio-panel--16">
+    <div class="panel-glass">
+      <span class="panel-eyebrow">Depoimento</span>
+      <h2 class="panel-title" style="font-size:clamp(1.4rem,3.5vw,2.2rem);margin-bottom:0.25rem;">O Que Dizem</h2>
+      <div class="testimonial-card">
+        <img class="testimonial-avatar" src="https://picsum.photos/seed/avatar/112/112" alt="Cliente" loading="lazy">
+        <p class="testimonial-quote">
+          "A Orion Platform transformou completamente nossa operação.
+          Reduzimos custos, aumentamos a produtividade e ganhamos
+          visibilidade em tempo real sobre cada área do negócio."
+        </p>
+        <div class="testimonial-author">Carlos Mendes</div>
+        <div class="testimonial-role">CTO, Orion Corp</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel 17: Gallery -->
+  <div class="portfolio-panel portfolio-panel--17">
+    <div class="panel-glass">
+      <span class="panel-eyebrow">Galeria</span>
+      <h2 class="panel-title" style="font-size:clamp(1.4rem,3.5vw,2.2rem);margin-bottom:0.25rem;">Telas do Sistema</h2>
+      <div class="gallery-grid">
+        <img src="https://picsum.photos/seed/dash1/260/180" alt="Dashboard" loading="lazy">
+        <img src="https://picsum.photos/seed/dash2/260/180" alt="Analytics" loading="lazy">
+        <img src="https://picsum.photos/seed/dash3/260/180" alt="CRM" loading="lazy">
+        <img src="https://picsum.photos/seed/dash4/260/180" alt="Reports" loading="lazy">
+        <img src="https://picsum.photos/seed/dash5/260/180" alt="Settings" loading="lazy">
+        <img src="https://picsum.photos/seed/dash6/260/180" alt="Mobile" loading="lazy">
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel 18: Process Timeline -->
+  <div class="portfolio-panel portfolio-panel--18">
+    <div class="panel-glass">
+      <span class="panel-eyebrow">Processo</span>
+      <h2 class="panel-title" style="font-size:clamp(1.4rem,3.5vw,2.2rem);margin-bottom:0.25rem;">Metodologia</h2>
+      <div class="timeline-flow">
+        <span class="timeline-node">Descoberta</span>
+        <span class="timeline-arrow">▶</span>
+        <span class="timeline-node">Pesquisa</span>
+        <span class="timeline-arrow">▶</span>
+        <span class="timeline-node">UX</span>
+        <span class="timeline-arrow">▶</span>
+        <span class="timeline-node">UI</span>
+        <span class="timeline-arrow">▶</span>
+        <span class="timeline-node">Dev</span>
+        <span class="timeline-arrow">▶</span>
+        <span class="timeline-node">Integração</span>
+        <span class="timeline-arrow">▶</span>
+        <span class="timeline-node">QA</span>
+        <span class="timeline-arrow">▶</span>
+        <span class="timeline-node">Deploy</span>
+        <span class="timeline-arrow">▶</span>
+        <span class="timeline-node">Evolução</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel 19: Differentiators -->
+  <div class="portfolio-panel portfolio-panel--19">
+    <div class="panel-glass">
+      <span class="panel-eyebrow">Diferenciais</span>
+      <h2 class="panel-title" style="font-size:clamp(1.4rem,3.5vw,2.2rem);margin-bottom:0.25rem;">Por Que Nos Escolher</h2>
+      <div class="diff-grid">
+        <div class="diff-card">
+          <div class="diff-label">Escalabilidade</div>
+          <div class="diff-desc">Arquitetura cloud native preparada para milhões</div>
+        </div>
+        <div class="diff-card">
+          <div class="diff-label">Alta Performance</div>
+          <div class="diff-desc">Otimizado com CDN, caching e code splitting</div>
+        </div>
+        <div class="diff-card">
+          <div class="diff-label">Segurança</div>
+          <div class="diff-desc">Criptografia de ponta a ponta e conformidade LGPD</div>
+        </div>
+        <div class="diff-card">
+          <div class="diff-label">Design Premium</div>
+          <div class="diff-desc">Interface consistente com design system exclusivo</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel 20: FAQ -->
+  <div class="portfolio-panel portfolio-panel--20">
+    <div class="panel-glass">
+      <span class="panel-eyebrow">FAQ</span>
+      <h2 class="panel-title" style="font-size:clamp(1.4rem,3.5vw,2.2rem);margin-bottom:0.25rem;">Perguntas Frequentes</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-q">Quanto tempo leva para implementar?</div>
+          <div class="faq-a">O ciclo médio é de 8 a 12 semanas, dependendo da complexidade.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">A plataforma aceita integração com sistemas legados?</div>
+          <div class="faq-a">Sim, a API aberta permite conectar qualquer sistema existente.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Há suporte durante a migração de dados?</div>
+          <div class="faq-a">Oferecemos acompanhamento dedicado com engenharia especializada.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Panel 21: CTA -->
+  <div class="portfolio-panel portfolio-panel--21">
+    <div class="panel-glass">
+      <span class="panel-eyebrow">Próximo Passo</span>
+      <h2 class="panel-title" style="font-size:clamp(1.4rem,3.5vw,2.2rem);margin-bottom:0.5rem;">Seu projeto pode ser o próximo</h2>
+      <p class="cta-text">Vamos construir algo extraordinário juntos.</p>
+      <a class="cta-button" href="#">Solicitar Projeto →</a>
+    </div>
+  </div>
+
+</div>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js'></script>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/three.js/100/three.min.js'></script>    <link rel="stylesheet" href="./portfolio-panels.css">
+    <script src='https://s3-us-west-2.amazonaws.com/s.cdpn.io/68819/EffectComposer.js'></script>
+<script src='https://s3-us-west-2.amazonaws.com/s.cdpn.io/68819/RenderPass.js'></script>
+<script src='https://s3-us-west-2.amazonaws.com/s.cdpn.io/68819/ShaderPass.js'></script>
+<script src='https://s3-us-west-2.amazonaws.com/s.cdpn.io/68819/CopyShader.js'></script>
+<script src='https://s3-us-west-2.amazonaws.com/s.cdpn.io/68819/LuminosityHighPassShader.js'></script>
+<script src='https://s3-us-west-2.amazonaws.com/s.cdpn.io/68819/UnrealBloomPass.js'></script>
+<script src='https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/gsap-latest-beta.min.js'></script>
+<script src='https://s3-us-west-2.amazonaws.com/s.cdpn.io/16327/ScrollTrigger.min.js'></script>
+<script src='https://codepen.io/motionharvest/pen/wBvaRbB/2e0a33310abc78fed3c00970d23e6f5c.js'></script>    <script  src="./script.js"></script>
+    <script  src="./portfolio-panels.js"></script>
+
+  </body>
+  
+</html>
